@@ -1,0 +1,8 @@
+<?xml version="1.0" ?><message:GenericData xmlns:message="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:generic="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/data/generic"><message:Header><message:ID>TESTFLOW</message:ID><message:Prepared>PREPARED</message:Prepared></message:Header><message:DataSet>
+<generic:Series><generic:SeriesKey><generic:Value id="FREQ" value="M"/><generic:Value id="ITEM" value="UMLR"/></generic:SeriesKey>
+<generic:Attributes><generic:Value id="BBK_TITLE" value="Umlaufsrendite inländischer Inhaberschuldverschreibungen / Monatsdurchschnitt"/><generic:Value id="BBK_TITLE_ENG" value="Yield on debt securities outstanding / monthly average"/><generic:Value id="BBK_UNIT" value="% p.a."/><generic:Value id="BBK_UNIT_MULT" value="0"/><generic:Value id="BBK_COMM_GEN" value="Ab 1999 neue Abgrenzung."/></generic:Attributes>
+<generic:Obs><generic:ObsDimension value="2026-11"/><generic:ObsValue value="2.5"/></generic:Obs></generic:Series>
+<generic:Series><generic:SeriesKey><generic:Value id="FREQ" value="A"/><generic:Value id="ITEM" value="HYPO"/></generic:SeriesKey>
+<generic:Attributes><generic:Value id="BBK_TITLE" value="Hypothekenzinsen für Wohnungsbaukredite"/><generic:Value id="BBK_UNIT" value="% p.a."/><generic:Value id="BBK_UNIT_MULT" value="0"/></generic:Attributes>
+<generic:Obs><generic:ObsDimension value="2026"/><generic:ObsValue value="3.9"/></generic:Obs></generic:Series>
+</message:DataSet></message:GenericData>
